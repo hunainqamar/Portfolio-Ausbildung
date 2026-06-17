@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="de" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hunain Qamar — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@400;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── THEME TOGGLE ── -->
+  <button class="theme-toggle" id="themeToggle" aria-label="Theme wechseln">
+    <span class="toggle-icon" id="toggleIcon">☀️</span>
+  </button>
+
+  <!-- ── NAVIGATION ── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-bracket">&lt;</span>HQ<span class="logo-bracket">/&gt;</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#home" class="nav-link active" data-section="home">Start</a></li>
+      <li><a href="#about" class="nav-link" data-section="about">Über mich</a></li>
+      <li><a href="#skills" class="nav-link" data-section="skills">Kompetenzen</a></li>
+      <li><a href="#projects" class="nav-link" data-section="projects">Projekte</a></li>
+      <li><a href="#education" class="nav-link" data-section="education">Bildung</a></li>
+      <li><a href="#contact" class="nav-link" data-section="contact">Kontakt</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menü öffnen">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section class="hero" id="home">
+    <div class="hero-bg-orbs">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">👋 Willkommen zu meinem Portfolio</p>
+      <h1 class="hero-title">
+        <span class="gradient-text">Hunain</span><br />Qamar
+      </h1>
+      <p class="hero-subtitle">Unternehmer · Grafikdesigner · Digitaler Gestalter</p>
+      <p class="hero-desc">
+        17-jähriger Gründer von <span class="highlight">genzmartz.com</span> aus Pakistan — auf dem Weg nach Deutschland für eine Ausbildung in Logistik & Transport.
+      </p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-primary">Projekte ansehen</a>
+        <a href="#contact" class="btn btn-outline">Kontakt aufnehmen</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num gradient-text">3+</span><span class="stat-label">Projekte</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num gradient-text">2</span><span class="stat-label">Zertifikate</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num gradient-text">3</span><span class="stat-label">Sprachen</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="avatar-ring">
+        <div class="avatar-inner">
+          <span class="avatar-initials">HQ</span>
+        </div>
+        <div class="ring ring-1"></div>
+        <div class="ring ring-2"></div>
+      </div>
+      <div class="floating-badge badge-1">🎨 Designer</div>
+      <div class="floating-badge badge-2">🚚 Logistik</div>
+      <div class="floating-badge badge-3">🔐 Cybersecurity</div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ── -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">01 — Über mich</span>
+        <h2 class="section-title">Meine <span class="gradient-text">Geschichte</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>Hallo! Ich bin Hunain, 17 Jahre alt, und komme aus Arifwala, Pakistan. Was mich antreibt, ist eine tiefe Neugier: Wie funktionieren Dinge wirklich — hinter der Benutzeroberfläche, hinter dem Bildschirm, hinter der Tür des Lagers?</p>
+          <p>Mit 16 Jahren habe ich <strong class="highlight">genzmartz.com</strong> gegründet — einen Multi-Vendor-Marktplatz, auf dem mehrere Anbieter ihre Produkte verkaufen. Ich war Geschäftsführer, Designer, Logistiker und Kundendienstmitarbeiter in einer Person.</p>
+          <p>Mein Ziel ist es, nach Deutschland zu kommen und eine fundierte Ausbildung in Logistik & Transport zu absolvieren — als Fundament für ein späteres Cybersecurity-Studium zum Schutz digitaler Lieferketten.</p>
+          <div class="about-quote">
+            <span class="quote-mark">"</span>
+            Ich lerne am liebsten, indem ich anfange — ein System erkunde, seine Teile verstehe und dann anpacke, um es besser zu machen.
+          </div>
+        </div>
+        <div class="about-cards">
+          <div class="about-card card-green">
+            <div class="about-card-icon">🎨</div>
+            <h4>Design</h4>
+            <p>UI/UX, Branding & visuelle Systeme für Genzmartz</p>
+          </div>
+          <div class="about-card card-blue">
+            <div class="about-card-icon">📦</div>
+            <h4>Logistik</h4>
+            <p>Lager-Workflows, Bestandsverfolgung & Lieferanten-Koordination</p>
+          </div>
+          <div class="about-card card-purple">
+            <div class="about-card-icon">📊</div>
+            <h4>Marketing</h4>
+            <p>Performance-Kampagnen mit datenbasierten Design-Entscheidungen</p>
+          </div>
+          <div class="about-card card-orange">
+            <div class="about-card-icon">🔐</div>
+            <h4>Zukunft</h4>
+            <p>Bachelor in Cybersecurity — digitale Lieferketten absichern</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SKILLS ── -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">02 — Kompetenzen</span>
+        <h2 class="section-title">Was ich <span class="gradient-text">mitbringe</span></h2>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🎨</span>
+            <h3>Kreativ / Visuell</h3>
+          </div>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Figma</span><span class="skill-pct">88%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill fill-green" style="--w:88%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Canva Pro</span><span class="skill-pct">95%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill fill-green" style="--w:95%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Brand Identity</span><span class="skill-pct">82%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill fill-green" style="--w:82%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>UI/UX Design</span><span class="skill-pct">80%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill fill-green" style="--w:80%"></div></div>
+            </div>
+          </div>
+          <div class="skill-tags">
+            <span class="tag tag-green">Figma</span>
+            <span class="tag tag-green">Canva</span>
+            <span class="tag tag-green">Typografie</span>
+            <span class="tag tag-green">Responsive Layouts</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">💻</span>
+            <h3>Digital Operations</h3>
+          </div>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>E-Commerce</span><span class="skill-pct">85%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill fill-blue" style="--w:85%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Performance Marketing</span><span class="skill-pct">78%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill fill-blue" style="--w:78%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Datenanalyse</span><span class="skill-pct">70%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill fill-blue" style="--w:70%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>SEO-Grundlagen</span><span class="skill-pct">72%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill fill-blue" style="--w:72%"></div></div>
+            </div>
+          </div>
+          <div class="skill-tags">
+            <span class="tag tag-blue">Meta Ads</span>
+            <span class="tag tag-blue">Google Ads</span>
+            <span class="tag tag-blue">KPI-Analyse</span>
+            <span class="tag tag-blue">A/B-Testing</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🚚</span>
+            <h3>Logistik / Systeme</h3>
+          </div>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Lager-Workflows</span><span class="skill-pct">75%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill fill-purple" style="--w:75%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Bestandsverfolgung</span><span class="skill-pct">80%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill fill-purple" style="--w:80%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Lieferanten-Koordination</span><span class="skill-pct">73%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill fill-purple" style="--w:73%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Dashboard-Design</span><span class="skill-pct">85%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill fill-purple" style="--w:85%"></div></div>
+            </div>
+          </div>
+          <div class="skill-tags">
+            <span class="tag tag-purple">Versandprozesse</span>
+            <span class="tag tag-purple">Google Sheets</span>
+            <span class="tag tag-purple">Prozessoptimierung</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROJECTS ── -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">03 — Projekte</span>
+        <h2 class="section-title">Meine <span class="gradient-text">Fallstudien</span></h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <div class="project-top proj-top-green">
+            <span class="proj-num">01</span>
+            <div class="proj-icon-wrap">🏪</div>
+          </div>
+          <div class="project-body">
+            <span class="proj-label">UI/UX & Markenidentität</span>
+            <h3 class="proj-title">Genzmartz — Visuelles System</h3>
+            <p class="proj-desc">Von Grund auf ein kohärentes visuelles Identitätssystem entwickelt: Farbpalette, Typografiehierarchie, Navigation und Produkt-Kacheln. Alle Screens in Figma prototypisiert — basierend auf echtem Nutzer-Feedback aus dem laufenden Betrieb.</p>
+            <div class="proj-placeholder">[ Screenshot: Genzmartz UI / Startseite ]</div>
+            <div class="proj-tags">
+              <span class="tag tag-green">Figma</span>
+              <span class="tag tag-green">Canva</span>
+              <span class="tag tag-green">UI/UX</span>
+              <span class="tag tag-green">Brand Identity</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-top proj-top-blue">
+            <span class="proj-num">02</span>
+            <div class="proj-icon-wrap">📈</div>
+          </div>
+          <div class="project-body">
+            <span class="proj-label">Performance Marketing</span>
+            <h3 class="proj-title">Datenbasiertes Werbemittel-Design</h3>
+            <p class="proj-desc">Werbemittel entwickelt, die messbar effektiv sind. CTR, Conversion Rate und ROAS analysiert, um Layouts, Farbgebung und Bildsprache gezielt zu optimieren. Gestalterische Entscheidungen mit analytischem Denken verknüpft.</p>
+            <div class="proj-placeholder">[ Screenshot: Werbemittel / Analytics-Dashboard ]</div>
+            <div class="proj-tags">
+              <span class="tag tag-blue">Meta Ads</span>
+              <span class="tag tag-blue">A/B-Testing</span>
+              <span class="tag tag-blue">KPI-Analyse</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-top proj-top-purple">
+            <span class="proj-num">03</span>
+            <div class="proj-icon-wrap">📦</div>
+          </div>
+          <div class="project-body">
+            <span class="proj-label">Logistik-Systeme</span>
+            <h3 class="proj-title">Lager-Dashboards & Bestandsverfolgung</h3>
+            <p class="proj-desc">Eigene Logistik-Dashboards und Tracking-Tabellen entwickelt. Kritische Informationen — Lagerort, Menge, Lieferstatus — auf einen Blick erkennbar durch Farbkodierung, Typografiehierarchien und logische Filterstrukturen.</p>
+            <div class="proj-placeholder">[ Screenshot: Logistik-Dashboard / Tabelle ]</div>
+            <div class="proj-tags">
+              <span class="tag tag-purple">Google Sheets</span>
+              <span class="tag tag-purple">Bestandsmanagement</span>
+              <span class="tag tag-purple">Prozessoptimierung</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── EDUCATION ── -->
+  <section class="section section-alt" id="education">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">04 — Bildungsweg</span>
+        <h2 class="section-title">Qualifikationen &amp; <span class="gradient-text">Zertifikate</span></h2>
+      </div>
+      <div class="edu-grid">
+
+        <div class="edu-timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot dot-green"></div>
+            <div class="timeline-content">
+              <span class="timeline-year">2024</span>
+              <h4>Matrikulation (SSC)</h4>
+              <p>Gov. M High School Arifwala</p>
+              <span class="badge badge-green">A+ Note — Bestnote</span>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot dot-amber"></div>
+            <div class="timeline-content">
+              <span class="timeline-year">2026</span>
+              <h4>Intermediate (HSSC)</h4>
+              <p>BISE Punjab</p>
+              <span class="badge badge-amber">In Arbeit</span>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot dot-blue"></div>
+            <div class="timeline-content">
+              <span class="timeline-year">2023</span>
+              <h4>Grafikdesign-Zertifikat</h4>
+              <p>Canva — Design Foundations</p>
+              <span class="badge badge-blue">Abgeschlossen</span>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot dot-blue"></div>
+            <div class="timeline-content">
+              <span class="timeline-year">2024</span>
+              <h4>Digitales Marketing-Zertifikat</h4>
+              <p>HP / LIFE Program</p>
+              <span class="badge badge-blue">Abgeschlossen</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="edu-right">
+          <div class="lang-card">
+            <h3 class="lang-card-title">🌍 Sprachkenntnisse</h3>
+            <div class="lang-item">
+              <div class="lang-top"><span class="lang-name">Urdu</span><span class="lang-level">Muttersprache</span></div>
+              <div class="lang-track"><div class="lang-fill fill-green" style="--w:100%"></div></div>
+            </div>
+            <div class="lang-item">
+              <div class="lang-top"><span class="lang-name">Englisch</span><span class="lang-level">Fließend (C1)</span></div>
+              <div class="lang-track"><div class="lang-fill fill-blue" style="--w:88%"></div></div>
+            </div>
+            <div class="lang-item">
+              <div class="lang-top"><span class="lang-name">Deutsch</span><span class="lang-level">B1/B2 — Aug. 2025</span></div>
+              <div class="lang-track"><div class="lang-fill fill-purple" style="--w:55%"></div></div>
+            </div>
+          </div>
+          <div class="exam-notice">
+            <span class="exam-icon">📋</span>
+            <div>
+              <strong>Offizielle Deutschprüfung</strong>
+              <p>Goethe-Institut / telc — Niveau B1<br />Geplant: August 2025 · B2 direkt danach</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">05 — Kontakt</span>
+        <h2 class="section-title">Lassen Sie uns <span class="gradient-text">sprechen</span></h2>
+        <p class="section-sub">Jedes große Projekt beginnt mit einem Gespräch. Ich freue mich auf Ihre Nachricht.</p>
+      </div>
+      <div class="contact-grid">
+        <a class="contact-card" href="mailto:coderzcreative@gmail.com">
+          <div class="contact-icon-wrap ci-green">📧</div>
+          <div><div class="contact-label">E-Mail</div><div class="contact-value">coderzcreative@gmail.com</div></div>
+        </a>
+        <a class="contact-card" href="https://wa.me/923001367611" target="_blank" rel="noopener">
+          <div class="contact-icon-wrap ci-teal">💬</div>
+          <div><div class="contact-label">WhatsApp</div><div class="contact-value">+92 300 1367611</div></div>
+        </a>
+        <a class="contact-card" href="https://coderz.co.site" target="_blank" rel="noopener">
+          <div class="contact-icon-wrap ci-blue">🌐</div>
+          <div><div class="contact-label">Portfolio-Website</div><div class="contact-value">coderz.co.site</div></div>
+        </a>
+        <a class="contact-card" href="https://genzmartz.com" target="_blank" rel="noopener">
+          <div class="contact-icon-wrap ci-orange">🛒</div>
+          <div><div class="contact-label">Marktplatz</div><div class="contact-value">genzmartz.com</div></div>
+        </a>
+        <a class="contact-card" href="#" target="_blank" rel="noopener">
+          <div class="contact-icon-wrap ci-purple">💼</div>
+          <div><div class="contact-label">LinkedIn</div><div class="contact-value">Profil einfügen</div></div>
+        </a>
+        <a class="contact-card" href="#" target="_blank" rel="noopener">
+          <div class="contact-icon-wrap ci-dark">🐱</div>
+          <div><div class="contact-label">GitHub</div><div class="contact-value">Profil einfügen</div></div>
+        </a>
+      </div>
+
+      <div class="vision-box">
+        <div class="vision-glow"></div>
+        <div class="vision-content">
+          <h3 class="vision-title">🔭 Zukunftsvision</h3>
+          <p>Physische Logistik und digitale Sicherheit sind keine gegensätzlichen Welten — sie sind zwei Seiten derselben modernen Lieferkette. Nach der Ausbildung in Logistik & Transport werde ich ein Bachelor-Studium in <strong class="highlight">Cybersecurity</strong> absolvieren — um genau die Schwachstellen zu schützen, die entstehen, wenn Warenwirtschaftssysteme, Sendungsverfolgung und Lieferanten-Netzwerke digitalisiert werden.</p>
+          <p class="vision-quote">"Wer versteht, wie ein System physisch funktioniert, kann es digital absichern."</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-logo"><span class="logo-bracket">&lt;</span>HQ<span class="logo-bracket">/&gt;</span></span>
+      <p>© 2025 Hunain Qamar · Mit ❤️ gestaltet</p>
+      <p class="footer-mono">coderzcreative@gmail.com</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
